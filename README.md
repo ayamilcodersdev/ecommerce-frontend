@@ -1,5 +1,11 @@
 # E-commerce Frontend
 
+![Stack](https://img.shields.io/badge/Stack-HTML%20%2F%20CSS%20%2F%20JavaScript-0552df?style=flat-square) ![Project type](https://img.shields.io/badge/Project%20type-Storefront%20demo-0f3cb0?style=flat-square)
+
+[Prerequisites](#prerequisites) · [Walkthrough](#step-by-step-walkthrough) · [File flow](#how-the-files-fit-together) · [Troubleshooting](#troubleshooting)
+
+---
+
 A browser-based storefront UI project. Open [project2/index.html](project2/index.html) to preview locally. The project lives in `project2/` with its CSS, images, and JavaScript under `css/`, `images/`, and `js/`.
 
 Use sample data when reviewing the interface. This repository is a frontend demo, not a production storefront.
@@ -21,8 +27,14 @@ A modern browser and the complete `project2/` directory.
 
 ## Troubleshooting
 
+<details>
+<summary>Common preview and setup issues</summary>
+
 If loading locally shows missing assets, check that you extracted the whole directory and that filename capitalization matches the HTML.
+
+</details>
 
 ## Scope and limitations
 
-Do not use this demo for real transactions or customer records.
+> [!NOTE]
+> Do not use this demo for real transactions or customer records.
