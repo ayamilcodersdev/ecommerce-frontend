@@ -23,6 +23,13 @@ A modern browser and the complete `project2/` directory.
 
 ## How the files fit together
 
+| Path | Role |
+| --- | --- |
+| [`project2/index.html`](project2/index.html) | Browser entry point |
+| [`project2/css/`](project2/css/) | Local styles |
+| [`project2/images/`](project2/images/) | Image assets |
+| [`project2/js/`](project2/js/) | Browser behavior |
+
 `project2/` is the single project root. Its HTML points to local styles, images, and JavaScript; retain the relative references when reorganizing the project.
 
 ## Troubleshooting
